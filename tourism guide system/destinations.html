@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tourism Guide System - Destinations</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/destinations.css">
+</head>
+<body>
+    <!-- Side Navbar -->
+    <nav class="sidebar">
+        <div class="profile">
+            <img src="images/profile.jpg" alt="Profile Picture" class="profile-img">
+            <div class="profile-info">
+                <h3>Welcome Back!</h3>
+                <p>Travel Enthusiast</p>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="destinations.html" class="active"><i class="fas fa-map-marked-alt"></i> Destinations</a></li>
+            <li><a href="bookmarks.html"><i class="fas fa-bookmark"></i> Bookmarks</a></li>
+            <li><a href="history.html"><i class="fas fa-history"></i> History</a></li>
+            <li><a href="settings.html"><i class="fas fa-cog"></i> Settings</a></li>
+            <li><a href="help.html"><i class="fas fa-question-circle"></i> Help</a></li>
+        </ul>
+        <div class="logout">
+            <a href="#"><i class="fas fa-sign-out-alt"></i> Logout</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <header>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <h1>Popular Destinations</h1>
+        </header>
+
+        <section class="destinations-container">
+            <div class="destination-card">
+                <img src="images/images.jpeg" alt="Paris">
+                <div class="destination-info">
+                    <h2>Paris, France</h2>
+                    <p>The city of love with iconic landmarks like the Eiffel Tower and Louvre Museum.</p>
+                    <div class="destination-meta">
+                        <span><i class="fas fa-star"></i> 4.8</span>
+                        <span><i class="fas fa-dollar-sign"></i> $$$</span>
+                    </div>
+                    <a href="#" class="btn">Explore</a>
+                </div>
+            </div>
+
+            <div class="destination-card">
+                <img src="images/japan-725347-Header_Mobile.avif" alt="Tokyo">
+                <div class="destination-info">
+                    <h2>Tokyo, Japan</h2>
+                    <p>A vibrant mix of traditional culture and cutting-edge technology.</p>
+                    <div class="destination-meta">
+                        <span><i class="fas fa-star"></i> 4.9</span>
+                        <span><i class="fas fa-dollar-sign"></i> $$$$</span>
+                    </div>
+                    <a href="#" class="btn">Explore</a>
+                </div>
+            </div>
+
+            <div class="destination-card">
+                <img src="images/images (1).jpeg" alt="New York">
+                <div class="destination-info">
+                    <h2>New York, USA</h2>
+                    <p>The city that never sleeps with iconic skyscrapers and Central Park.</p>
+                    <div class="destination-meta">
+                        <span><i class="fas fa-star"></i> 4.7</span>
+                        <span><i class="fas fa-dollar-sign"></i> $$$$</span>
+                    </div>
+                    <a href="#" class="btn">Explore</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="js/destinations.js"></script>
+</body>
+</html>

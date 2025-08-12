@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tourism Guide System - Settings</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/settings.css">
+</head>
+<body>
+    <!-- Side Navbar -->
+    <nav class="sidebar">
+        <div class="profile">
+            <img src="images/profile.jpg" alt="Profile Picture" class="profile-img">
+            <div class="profile-info">
+                <h3>Welcome Back!</h3>
+                <p>Travel Enthusiast</p>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="destinations.html"><i class="fas fa-map-marked-alt"></i> Destinations</a></li>
+            <li><a href="bookmarks.html"><i class="fas fa-bookmark"></i> Bookmarks</a></li>
+            <li><a href="history.html"><i class="fas fa-history"></i> History</a></li>
+            <li><a href="settings.html" class="active"><i class="fas fa-cog"></i> Settings</a></li>
+            <li><a href="help.html"><i class="fas fa-question-circle"></i> Help</a></li>
+        </ul>
+        <div class="logout">
+            <a href="#"><i class="fas fa-sign-out-alt"></i> Logout</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <header>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <h1>Account Settings</h1>
+        </header>
+
+        <section class="settings-container">
+            <div class="settings-form">
+                <div class="form-group">
+                    <label for="profile-pic">Profile Picture</label>
+                    <div class="profile-pic-upload">
+                        <img src="images/profile.jpg" alt="Current Profile" id="current-profile-pic">
+                        <input type="file" id="profile-pic" accept="image/*">
+                        <label for="profile-pic" class="btn">Change Photo</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" value="traveler123">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" value="user@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Change Password</label>
+                    <input type="password" id="password" placeholder="Enter new password">
+                </div>
+
+                <div class="form-group">
+                    <label for="notifications">Notifications</label>
+                    <div class="toggle-switch">
+                        <input type="checkbox" id="notifications" checked>
+                        <label for="notifications"></label>
+                        <span>Enable notifications</span>
+                    </div>
+                </div>
+
+                <button class="btn save-btn">Save Changes</button>
+            </div>
+        </section>
+    </div>
+
+    <script src="js/settings.js"></script>
+</body>
+</html>
